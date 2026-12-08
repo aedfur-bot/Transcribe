@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "views": [
+    {
+      "id": "combo-driver-side",
+      "order": 2,
+      "title": "Driver side",
+      "description": "Left side of a tractor with a van trailer, front of the vehicle to the left.",
+      "vehicle_type": ["combination"],
+      "view_box": [0, 0, 1000, 320]
+    }
+  ]
+}

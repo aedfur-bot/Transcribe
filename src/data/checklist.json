@@ -1,0 +1,1881 @@
+{
+  "version": 1,
+  "source": "Florida Commercial Driver License Manual (pre-trip inspection test method). Text written in our own words; manual_ref points to the matching section.",
+  "page_refs_note": "Page numbers follow the manual layout as known when this file was written and were not checked against a printed copy. Spot-check against your edition.",
+  "sections": [
+    {
+      "id": "0",
+      "order": 0,
+      "title": "Approach and safety setup",
+      "applies_to": [
+        "all"
+      ]
+    },
+    {
+      "id": "1",
+      "order": 1,
+      "title": "Vehicle overview and paperwork",
+      "applies_to": [
+        "all"
+      ]
+    },
+    {
+      "id": "2",
+      "order": 2,
+      "title": "Engine compartment",
+      "applies_to": [
+        "all"
+      ]
+    },
+    {
+      "id": "3",
+      "order": 3,
+      "title": "Start engine and cab checks",
+      "applies_to": [
+        "all"
+      ]
+    },
+    {
+      "id": "4",
+      "order": 4,
+      "title": "Front of vehicle, lights and reflectors",
+      "applies_to": [
+        "all"
+      ]
+    },
+    {
+      "id": "5",
+      "order": 5,
+      "title": "Steering axle (suspension, brakes, tires)",
+      "applies_to": [
+        "all"
+      ]
+    },
+    {
+      "id": "6",
+      "order": 6,
+      "title": "Driver door and fuel area",
+      "applies_to": [
+        "all"
+      ]
+    },
+    {
+      "id": "7",
+      "order": 7,
+      "title": "Under vehicle (drive shaft, exhaust, frame)",
+      "applies_to": [
+        "all"
+      ]
+    },
+    {
+      "id": "8",
+      "order": 8,
+      "title": "Drive axles (suspension, brakes, tires)",
+      "applies_to": [
+        "all"
+      ]
+    },
+    {
+      "id": "9",
+      "order": 9,
+      "title": "Coupling devices (truck and trailer)",
+      "applies_to": [
+        "combination"
+      ]
+    },
+    {
+      "id": "10",
+      "order": 10,
+      "title": "Rear of truck or tractor, lights and reflectors",
+      "applies_to": [
+        "all"
+      ]
+    },
+    {
+      "id": "11",
+      "order": 11,
+      "title": "Trailer components (frame, landing gear, tandem release, lights, reflectors)",
+      "applies_to": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "12",
+      "order": 12,
+      "title": "Trailer axles (suspension, brakes, tires)",
+      "applies_to": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "13",
+      "order": 13,
+      "title": "Rear of trailer or vehicle, lights and reflectors",
+      "applies_to": [
+        "all"
+      ]
+    },
+    {
+      "id": "14",
+      "order": 14,
+      "title": "Left and right sides, cargo securement",
+      "applies_to": [
+        "all"
+      ]
+    },
+    {
+      "id": "15",
+      "order": 15,
+      "title": "Before departure: signal lights, mirrors, horn, heater and defroster",
+      "applies_to": [
+        "all"
+      ]
+    },
+    {
+      "id": "16",
+      "order": 16,
+      "title": "Engine start, air and hydraulic brake tests",
+      "applies_to": [
+        "all"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ap-park-01",
+      "section_id": "0",
+      "order": 1,
+      "title": "Parked safely on level ground",
+      "what_to_check": "Vehicle is on firm, level ground out of traffic, with the parking brake set before you begin.",
+      "manual_ref": "Sec 2.1, p. 2-4",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "ap-chock-01",
+      "section_id": "0",
+      "order": 2,
+      "title": "Wheels chocked",
+      "what_to_check": "Wheels are chocked so the vehicle cannot roll while you are working around or under it.",
+      "manual_ref": "Sec 11.1, p. 11-1",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "ap-keys-01",
+      "section_id": "0",
+      "order": 3,
+      "title": "Engine off and keys secured",
+      "what_to_check": "Engine is off and the key is in your pocket before you reach into the engine compartment or under the vehicle.",
+      "manual_ref": "Sec 2.1, p. 2-4",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "ov-general-01",
+      "section_id": "1",
+      "order": 1,
+      "title": "General condition as you approach",
+      "what_to_check": "Walk up looking for body damage, missing parts, or a vehicle that leans or sags to one side.",
+      "manual_ref": "Sec 2.1, p. 2-4",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "ov-leaks-01",
+      "section_id": "1",
+      "order": 2,
+      "title": "Fresh leaks under the vehicle",
+      "what_to_check": "Look on the ground under the vehicle for fresh oil, coolant, grease, or fuel.",
+      "manual_ref": "Sec 2.1, p. 2-4",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "ov-area-01",
+      "section_id": "1",
+      "order": 3,
+      "title": "Hazards around the vehicle",
+      "what_to_check": "Check for people, other vehicles, objects, and low wires or limbs that could be a hazard when you move.",
+      "manual_ref": "Sec 2.1, p. 2-4",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "ov-dvir-01",
+      "section_id": "1",
+      "order": 4,
+      "title": "Last inspection report reviewed",
+      "what_to_check": "Read the most recent vehicle inspection report. Any defects listed must show as repaired, or as not needing repair.",
+      "manual_ref": "Sec 2.1, p. 2-4",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "ov-papers-01",
+      "section_id": "1",
+      "order": 5,
+      "title": "Vehicle papers on board",
+      "what_to_check": "Registration, proof of insurance, and any required permits are in the cab and current.",
+      "manual_ref": "Sec 2.1, p. 2-2",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "en-oil-01",
+      "section_id": "2",
+      "order": 1,
+      "title": "Engine oil level",
+      "what_to_check": "Oil on the dipstick is above the refill mark and below the full mark.",
+      "manual_ref": "Sec 11.1.1, p. 11-1",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "en-coolant-01",
+      "section_id": "2",
+      "order": 2,
+      "title": "Coolant level and radiator hoses",
+      "what_to_check": "Coolant is at the proper level in the sight glass or reservoir. Hoses are not cracked, swollen, or leaking.",
+      "manual_ref": "Sec 11.1.1, p. 11-1",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "en-ps-01",
+      "section_id": "2",
+      "order": 3,
+      "title": "Power steering fluid and hoses",
+      "what_to_check": "Fluid is above the refill mark on the dipstick or reservoir. Hoses are not cracked, worn, or leaking.",
+      "manual_ref": "Sec 11.1.1, p. 11-1",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "en-trans-01",
+      "section_id": "2",
+      "order": 4,
+      "title": "Automatic transmission fluid (if equipped)",
+      "what_to_check": "If the vehicle has an automatic transmission, check the fluid level, usually with the engine running.",
+      "manual_ref": "Sec 2.1, p. 2-5",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "en-washer-01",
+      "section_id": "2",
+      "order": 5,
+      "title": "Windshield washer fluid",
+      "what_to_check": "Washer reservoir has enough fluid.",
+      "manual_ref": "Sec 2.1, p. 2-5",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "en-belts-01",
+      "section_id": "2",
+      "order": 6,
+      "title": "Drive belts (water pump, alternator, compressor, power steering)",
+      "what_to_check": "Each belt is snug, with about 1/2 to 3/4 inch of play when pressed at the center of its longest span. No cracks, fraying, or glazing.",
+      "manual_ref": "Sec 11.1.1, p. 11-1",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "en-alt-01",
+      "section_id": "2",
+      "order": 7,
+      "title": "Alternator",
+      "what_to_check": "Mounted securely; wiring is attached and not damaged.",
+      "manual_ref": "Sec 11.1.1, p. 11-2",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "en-waterpump-01",
+      "section_id": "2",
+      "order": 8,
+      "title": "Water pump",
+      "what_to_check": "Mounted securely and not leaking.",
+      "manual_ref": "Sec 11.1.1, p. 11-2",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "en-compressor-01",
+      "section_id": "2",
+      "order": 9,
+      "title": "Air compressor",
+      "what_to_check": "Mounted securely and not leaking. If belt-driven, the belt passes the belt check above.",
+      "manual_ref": "Sec 11.1.1, p. 11-2",
+      "safety_critical": false,
+      "tags": [
+        "air_brakes"
+      ]
+    },
+    {
+      "id": "en-master-01",
+      "section_id": "2",
+      "order": 10,
+      "title": "Hydraulic brake master cylinder and fluid",
+      "what_to_check": "Master cylinder is secure and not leaking. Brake fluid is at the level marked on the reservoir.",
+      "manual_ref": "Sec 11.1.1, p. 11-2",
+      "safety_critical": true,
+      "tags": [
+        "hydraulic_brakes"
+      ]
+    },
+    {
+      "id": "en-steerbox-01",
+      "section_id": "2",
+      "order": 11,
+      "title": "Steering gear box",
+      "what_to_check": "Box is securely mounted with no missing nuts, bolts, or cotter keys, and is not leaking.",
+      "manual_ref": "Sec 11.1.1, p. 11-2",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "en-hoses-01",
+      "section_id": "2",
+      "order": 12,
+      "title": "Other hoses and leaks in the compartment",
+      "what_to_check": "No fluid leaks in the engine compartment. Hoses are in good condition.",
+      "manual_ref": "Sec 2.1, p. 2-5",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "en-wiring-01",
+      "section_id": "2",
+      "order": 13,
+      "title": "Electrical wiring",
+      "what_to_check": "Insulation on wiring is not cracked, worn, or chafed.",
+      "manual_ref": "Sec 2.1, p. 2-5",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "en-hood-01",
+      "section_id": "2",
+      "order": 14,
+      "title": "Hood or cab closed and latched",
+      "what_to_check": "After checking, close the hood (or lower the tilt cab) and confirm it is latched.",
+      "manual_ref": "Sec 2.1, p. 2-5",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "cab-start-01",
+      "section_id": "3",
+      "order": 1,
+      "title": "Safe engine start",
+      "what_to_check": "Parking brake set, transmission in neutral (or park), clutch pressed down, then start the engine and listen for unusual noises.",
+      "manual_ref": "Sec 11.1.2, p. 11-3",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "cab-oilgauge-01",
+      "section_id": "3",
+      "order": 2,
+      "title": "Oil pressure gauge",
+      "what_to_check": "Oil pressure rises to normal within a few seconds of starting.",
+      "manual_ref": "Sec 11.1.2, p. 11-3",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "cab-gauges-01",
+      "section_id": "3",
+      "order": 3,
+      "title": "Other gauges and warning lights",
+      "what_to_check": "Voltmeter or ammeter shows charging, coolant temperature rises gradually to normal, and warning lights go out after start.",
+      "manual_ref": "Sec 11.1.2, p. 11-3",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "cab-steerplay-01",
+      "section_id": "3",
+      "order": 4,
+      "title": "Play in the steering wheel",
+      "what_to_check": "With the engine running, turn the wheel until the front tires begin to move. Free play should be no more than about 10 degrees (about 2 inches at the rim of a 20-inch wheel).",
+      "manual_ref": "Sec 11.1.2, p. 11-3",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "cab-clutch-01",
+      "section_id": "3",
+      "order": 5,
+      "title": "Clutch and gearshift",
+      "what_to_check": "Clutch pedal has a small amount of free play before it engages, and the gearshift moves into each gear without binding.",
+      "manual_ref": "Sec 11.1.2, p. 11-3",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ],
+      "verify": true,
+      "verify_note": "The manual gives a specific clutch free-play distance (commonly stated as about 1 to 2 inches). Confirm the figure in your edition before quoting it to the examiner."
+    },
+    {
+      "id": "cab-windshield-01",
+      "section_id": "3",
+      "order": 6,
+      "title": "Windshield",
+      "what_to_check": "Clean, with no cracks or damage that block your view, and no illegal stickers.",
+      "manual_ref": "Sec 11.1.2, p. 11-3",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "cab-wipers-01",
+      "section_id": "3",
+      "order": 7,
+      "title": "Wipers and washers",
+      "what_to_check": "Wiper arms and blades are secure and not damaged; wipers and washers work.",
+      "manual_ref": "Sec 11.1.2, p. 11-3",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "cab-indicators-01",
+      "section_id": "3",
+      "order": 8,
+      "title": "Light indicators on the dash",
+      "what_to_check": "Turn signal, four-way flasher, and high beam indicators light when those functions are switched on.",
+      "manual_ref": "Sec 11.1.2, p. 11-3",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "cab-seatbelt-01",
+      "section_id": "3",
+      "order": 9,
+      "title": "Seat belt",
+      "what_to_check": "Belt is securely mounted, adjusts, latches, and is not torn or frayed.",
+      "manual_ref": "Sec 11.1.2, p. 11-3",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "cab-emergency-01",
+      "section_id": "3",
+      "order": 10,
+      "title": "Emergency equipment",
+      "what_to_check": "Fire extinguisher is charged, rated, and secured. Three reflective warning triangles are on board. Spare fuses if the vehicle uses them.",
+      "manual_ref": "Sec 11.1.2, p. 11-4",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "cab-loose-01",
+      "section_id": "3",
+      "order": 11,
+      "title": "Loose objects in the cab",
+      "what_to_check": "Nothing loose that could roll under the pedals or distract you while driving.",
+      "manual_ref": "Sec 2.1, p. 2-5",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "fr-headlights-01",
+      "section_id": "4",
+      "order": 1,
+      "title": "Headlights (low and high beam)",
+      "what_to_check": "Both beams work, lenses are clean and not cracked.",
+      "manual_ref": "Sec 2.1, p. 2-6",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "fr-signals-01",
+      "section_id": "4",
+      "order": 2,
+      "title": "Front turn signals and four-way flashers",
+      "what_to_check": "Front signals and flashers work, are amber, clean, and not broken.",
+      "manual_ref": "Sec 2.1, p. 2-6",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "fr-clearance-01",
+      "section_id": "4",
+      "order": 3,
+      "title": "Front clearance and identification lights",
+      "what_to_check": "Lights work, are amber, clean, and securely mounted.",
+      "manual_ref": "Sec 11.1.3, p. 11-4",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "fr-reflectors-01",
+      "section_id": "4",
+      "order": 4,
+      "title": "Front reflectors and reflective tape",
+      "what_to_check": "Reflectors and tape are present, clean, the right color, and not broken.",
+      "manual_ref": "Sec 11.1.3, p. 11-4",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "sa-linkage-01",
+      "section_id": "5",
+      "order": 1,
+      "title": "Steering linkage",
+      "what_to_check": "Pitman arm, drag link, tie rods and their joints are not cracked, worn, or bent, with no missing nuts, bolts, or cotter keys.",
+      "manual_ref": "Sec 11.1.3, p. 11-4",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "sa-springs-01",
+      "section_id": "5",
+      "order": 2,
+      "title": "Leaf springs or air bags",
+      "what_to_check": "No missing, shifted, cracked, or broken leaves. Air bags (if equipped) are not leaking or damaged.",
+      "manual_ref": "Sec 11.1.3, p. 11-4",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "sa-mounts-01",
+      "section_id": "5",
+      "order": 3,
+      "title": "Spring mounts and hangers",
+      "what_to_check": "Mounts and hangers are not cracked or broken, with no missing bolts, and are firmly attached to the frame and axle.",
+      "manual_ref": "Sec 11.1.3, p. 11-4",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "sa-shocks-01",
+      "section_id": "5",
+      "order": 4,
+      "title": "Shock absorbers",
+      "what_to_check": "Securely mounted and not leaking.",
+      "manual_ref": "Sec 11.1.3, p. 11-4",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "sa-slack-01",
+      "section_id": "5",
+      "order": 5,
+      "title": "Slack adjusters and pushrods",
+      "what_to_check": "No broken, loose, or missing parts. With the brakes released, a pushrod you pull by hand should not move more than about 1 inch.",
+      "manual_ref": "Sec 11.1.3, p. 11-5; Sec 5.3, p. 5-10",
+      "safety_critical": true,
+      "tags": [
+        "air_brakes"
+      ],
+      "verify": true,
+      "verify_note": "The 1-inch hand-pull limit is a general rule of thumb; the allowed travel depends on the brake chamber type and size. Confirm the figure your examiner expects."
+    },
+    {
+      "id": "sa-chambers-01",
+      "section_id": "5",
+      "order": 6,
+      "title": "Brake chambers",
+      "what_to_check": "Chambers are not leaking, cracked, or dented, and are mounted securely.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "air_brakes"
+      ]
+    },
+    {
+      "id": "sa-brakehoses-01",
+      "section_id": "5",
+      "order": 7,
+      "title": "Brake hoses and lines",
+      "what_to_check": "Air hoses or hydraulic lines are not cracked, worn, chafed, or leaking, and are secured.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "sa-drums-01",
+      "section_id": "5",
+      "order": 8,
+      "title": "Brake drums and linings",
+      "what_to_check": "Drums have no cracks longer than half the width of the friction area. Linings are not dangerously thin, loose, or soaked with oil or grease.",
+      "manual_ref": "Sec 11.1.3, p. 11-5; Sec 2.1, p. 2-7",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "sa-tread-01",
+      "section_id": "5",
+      "order": 9,
+      "title": "Tire tread depth",
+      "what_to_check": "Steering-axle tires need at least 4/32 inch of tread in every major groove.",
+      "manual_ref": "Sec 2.1, p. 2-7; Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "sa-tirecond-01",
+      "section_id": "5",
+      "order": 10,
+      "title": "Tire sidewalls and condition",
+      "what_to_check": "No cuts, bulges, or tread separation; no cords showing. Tires on the same axle match in size and type. Steering tires are not recapped or regrooved.",
+      "manual_ref": "Sec 2.1, p. 2-7; Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "sa-inflation-01",
+      "section_id": "5",
+      "order": 11,
+      "title": "Tire inflation",
+      "what_to_check": "Pressure checked with a gauge and matches the required pressure. Kicking or thumping a tire is not a valid check.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "sa-valve-01",
+      "section_id": "5",
+      "order": 12,
+      "title": "Valve stems and caps",
+      "what_to_check": "Valve stems are not cut, cracked, or bent, and caps are in place.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "sa-rims-01",
+      "section_id": "5",
+      "order": 13,
+      "title": "Rims and wheels",
+      "what_to_check": "Rims are not cracked, bent, or damaged, and show no welding repairs. No rust trails that suggest a loose rim.",
+      "manual_ref": "Sec 11.1.3, p. 11-5; Sec 2.1, p. 2-7",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "sa-lugs-01",
+      "section_id": "5",
+      "order": 14,
+      "title": "Lug nuts",
+      "what_to_check": "All lug nuts are present and tight. Rust trails or shiny threads around a nut are signs it is loose.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "sa-hub-01",
+      "section_id": "5",
+      "order": 15,
+      "title": "Hub oil seal and axle seal",
+      "what_to_check": "No leaks from the hub or axle seal. If there is a sight glass, the oil is at the proper level.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dd-door-01",
+      "section_id": "6",
+      "order": 1,
+      "title": "Driver door, steps and grab handles",
+      "what_to_check": "Door opens, closes, and latches. Hinges and glass are not damaged. Steps and handholds are secure and clear of mud or grease.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dd-mirror-01",
+      "section_id": "6",
+      "order": 2,
+      "title": "Mirror brackets",
+      "what_to_check": "Mirror mounts and brackets are secure and not damaged.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dd-fuel-01",
+      "section_id": "6",
+      "order": 3,
+      "title": "Fuel tank and cap",
+      "what_to_check": "Tank is securely mounted and not leaking. Cap is tight and the seal is in good condition. Any crossover line is secure.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dd-battery-01",
+      "section_id": "6",
+      "order": 4,
+      "title": "Battery box and batteries",
+      "what_to_check": "Wherever located: box and cover are secure, batteries are held down, connections are tight with no heavy corrosion, and cell caps are present.",
+      "manual_ref": "Sec 2.1, p. 2-7",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "uv-driveshaft-01",
+      "section_id": "7",
+      "order": 1,
+      "title": "Drive shaft and U-joints",
+      "what_to_check": "Shaft is not bent or cracked. Couplings are secure and free of foreign objects.",
+      "manual_ref": "Sec 11.1.3, p. 11-6",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "uv-exhaust-01",
+      "section_id": "7",
+      "order": 2,
+      "title": "Exhaust system",
+      "what_to_check": "Pipes, muffler, and tailpipe are mounted securely, not cracked or leaking, and not rubbing fuel lines, air lines, or wiring.",
+      "manual_ref": "Sec 11.1.3, p. 11-6",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "uv-frame-01",
+      "section_id": "7",
+      "order": 3,
+      "title": "Frame and cross members",
+      "what_to_check": "No cracks, broken welds, holes, or bends in the frame rails and cross members.",
+      "manual_ref": "Sec 11.1.3, p. 11-6",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "uv-lines-01",
+      "section_id": "7",
+      "order": 4,
+      "title": "Lines and wiring underneath",
+      "what_to_check": "Air lines and electrical wires are secured and not tangled, crimped, chafed, or dragging.",
+      "manual_ref": "Sec 11.1.3, p. 11-6",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dx-springs-01",
+      "section_id": "8",
+      "order": 1,
+      "title": "Leaf springs or air bags",
+      "what_to_check": "No missing, shifted, cracked, or broken leaves. Air bags (if equipped) are not leaking or damaged.",
+      "manual_ref": "Sec 11.1.3, p. 11-4",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dx-mounts-01",
+      "section_id": "8",
+      "order": 2,
+      "title": "Spring mounts and hangers",
+      "what_to_check": "Mounts and hangers are not cracked or broken, with no missing bolts, and are firmly attached to the frame and axle.",
+      "manual_ref": "Sec 11.1.3, p. 11-4",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dx-shocks-01",
+      "section_id": "8",
+      "order": 3,
+      "title": "Shock absorbers",
+      "what_to_check": "Securely mounted and not leaking.",
+      "manual_ref": "Sec 11.1.3, p. 11-4",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dx-torque-01",
+      "section_id": "8",
+      "order": 4,
+      "title": "Torque arms and U-bolts",
+      "what_to_check": "Torque rods or arms and U-bolts are not cracked or broken, with no missing parts.",
+      "manual_ref": "Sec 11.1.3, p. 11-4",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dx-slack-01",
+      "section_id": "8",
+      "order": 5,
+      "title": "Slack adjusters and pushrods",
+      "what_to_check": "No broken, loose, or missing parts. With the brakes released, a pushrod you pull by hand should not move more than about 1 inch.",
+      "manual_ref": "Sec 11.1.3, p. 11-5; Sec 5.3, p. 5-10",
+      "safety_critical": true,
+      "tags": [
+        "air_brakes"
+      ],
+      "verify": true,
+      "verify_note": "The 1-inch hand-pull limit is a general rule of thumb; the allowed travel depends on the brake chamber type and size. Confirm the figure your examiner expects."
+    },
+    {
+      "id": "dx-chambers-01",
+      "section_id": "8",
+      "order": 6,
+      "title": "Brake chambers",
+      "what_to_check": "Chambers are not leaking, cracked, or dented, and are mounted securely.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "air_brakes"
+      ]
+    },
+    {
+      "id": "dx-brakehoses-01",
+      "section_id": "8",
+      "order": 7,
+      "title": "Brake hoses and lines",
+      "what_to_check": "Air hoses or hydraulic lines are not cracked, worn, chafed, or leaking, and are secured.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dx-drums-01",
+      "section_id": "8",
+      "order": 8,
+      "title": "Brake drums and linings",
+      "what_to_check": "Drums have no cracks longer than half the width of the friction area. Linings are not dangerously thin, loose, or soaked with oil or grease.",
+      "manual_ref": "Sec 11.1.3, p. 11-5; Sec 2.1, p. 2-7",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dx-tread-01",
+      "section_id": "8",
+      "order": 9,
+      "title": "Tire tread depth",
+      "what_to_check": "Tires on this axle need at least 2/32 inch of tread in every major groove.",
+      "manual_ref": "Sec 2.1, p. 2-7; Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dx-tirecond-01",
+      "section_id": "8",
+      "order": 10,
+      "title": "Tire sidewalls and condition",
+      "what_to_check": "No cuts, bulges, or tread separation; no cords showing. Tires on the same axle match in size and type.",
+      "manual_ref": "Sec 2.1, p. 2-7; Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dx-inflation-01",
+      "section_id": "8",
+      "order": 11,
+      "title": "Tire inflation",
+      "what_to_check": "Pressure checked with a gauge and matches the required pressure. Kicking or thumping a tire is not a valid check.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dx-valve-01",
+      "section_id": "8",
+      "order": 12,
+      "title": "Valve stems and caps",
+      "what_to_check": "Valve stems are not cut, cracked, or bent, and caps are in place.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dx-rims-01",
+      "section_id": "8",
+      "order": 13,
+      "title": "Rims and wheels",
+      "what_to_check": "Rims are not cracked, bent, or damaged, and show no welding repairs. No rust trails that suggest a loose rim.",
+      "manual_ref": "Sec 11.1.3, p. 11-5; Sec 2.1, p. 2-7",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dx-lugs-01",
+      "section_id": "8",
+      "order": 14,
+      "title": "Lug nuts",
+      "what_to_check": "All lug nuts are present and tight. Rust trails or shiny threads around a nut are signs it is loose.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dx-hub-01",
+      "section_id": "8",
+      "order": 15,
+      "title": "Hub oil seal and axle seal",
+      "what_to_check": "No leaks from the hub or axle seal. If there is a sight glass, the oil is at the proper level.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "dx-duals-01",
+      "section_id": "8",
+      "order": 16,
+      "title": "Dual tire spacing",
+      "what_to_check": "Dual tires are evenly spaced, not touching each other, with nothing stuck between them.",
+      "manual_ref": "Sec 2.1, p. 2-7",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "cp-airlines-01",
+      "section_id": "9",
+      "order": 1,
+      "title": "Air lines to the trailer",
+      "what_to_check": "Service and emergency lines are connected to the correct glad hands, seals are good, no audible leaks, and there is enough slack for turns without dragging.",
+      "manual_ref": "Sec 11.1.4, p. 11-6; Sec 6.4, p. 6-13",
+      "safety_critical": true,
+      "tags": [
+        "combination",
+        "air_brakes"
+      ]
+    },
+    {
+      "id": "cp-electric-01",
+      "section_id": "9",
+      "order": 2,
+      "title": "Electrical line to the trailer",
+      "what_to_check": "Plug is fully seated and locked; cable is not cracked or chafed and has enough slack.",
+      "manual_ref": "Sec 11.1.4, p. 11-6",
+      "safety_critical": false,
+      "tags": [
+        "combination"
+      ]
+    },
+    {
+      "id": "cp-catwalk-01",
+      "section_id": "9",
+      "order": 3,
+      "title": "Catwalk",
+      "what_to_check": "Solid, clear of loose objects, and securely bolted to the frame.",
+      "manual_ref": "Sec 11.1.4, p. 11-6",
+      "safety_critical": false,
+      "tags": [
+        "combination"
+      ]
+    },
+    {
+      "id": "cp-mount-01",
+      "section_id": "9",
+      "order": 4,
+      "title": "Fifth wheel mounting bolts and brackets",
+      "what_to_check": "Mounting brackets, pins, and bolts are present and tight, with no cracks in the platform or frame.",
+      "manual_ref": "Sec 11.1.4, p. 11-6",
+      "safety_critical": true,
+      "tags": [
+        "combination"
+      ]
+    },
+    {
+      "id": "cp-skid-01",
+      "section_id": "9",
+      "order": 5,
+      "title": "Fifth wheel skid plate",
+      "what_to_check": "Plate is greased as required and securely mounted.",
+      "manual_ref": "Sec 11.1.4, p. 11-6",
+      "safety_critical": false,
+      "tags": [
+        "combination"
+      ]
+    },
+    {
+      "id": "cp-jaws-01",
+      "section_id": "9",
+      "order": 6,
+      "title": "Locking jaws",
+      "what_to_check": "Look from behind: jaws are closed around the shank of the kingpin, not its head.",
+      "manual_ref": "Sec 11.1.4, p. 11-6; Sec 6.3, p. 6-10",
+      "safety_critical": true,
+      "tags": [
+        "combination"
+      ]
+    },
+    {
+      "id": "cp-release-01",
+      "section_id": "9",
+      "order": 7,
+      "title": "Release arm",
+      "what_to_check": "Release arm is in the locked position and its safety latch is engaged.",
+      "manual_ref": "Sec 11.1.4, p. 11-6",
+      "safety_critical": true,
+      "tags": [
+        "combination"
+      ]
+    },
+    {
+      "id": "cp-kingpin-01",
+      "section_id": "9",
+      "order": 8,
+      "title": "Kingpin and apron",
+      "what_to_check": "Kingpin is not bent or worn. The trailer apron lies flat on the fifth wheel with no gap between them.",
+      "manual_ref": "Sec 11.1.4, p. 11-6; Sec 6.3, p. 6-10",
+      "safety_critical": true,
+      "tags": [
+        "combination"
+      ]
+    },
+    {
+      "id": "cp-slide-01",
+      "section_id": "9",
+      "order": 9,
+      "title": "Sliding fifth wheel (if equipped)",
+      "what_to_check": "Slide is not damaged, locking pins are fully engaged, and its position leaves room for turns without the cab hitting the trailer.",
+      "manual_ref": "Sec 11.1.4, p. 11-6",
+      "safety_critical": true,
+      "tags": [
+        "combination"
+      ]
+    },
+    {
+      "id": "cp-pintle-01",
+      "section_id": "9",
+      "order": 10,
+      "title": "Pintle hook or sliding pintle (truck and trailer)",
+      "what_to_check": "Pintle hook is securely mounted and not cracked or worn. If it slides, the locking pins are fully engaged.",
+      "manual_ref": "Sec 11.1.4, p. 11-6",
+      "safety_critical": true,
+      "tags": [
+        "combination"
+      ]
+    },
+    {
+      "id": "cp-hitchlever-01",
+      "section_id": "9",
+      "order": 11,
+      "title": "Hitch release lever and latch",
+      "what_to_check": "Latch is closed over the drawbar eye and the release lever is locked and secured.",
+      "manual_ref": "Sec 11.1.4, p. 11-6",
+      "safety_critical": true,
+      "tags": [
+        "combination"
+      ]
+    },
+    {
+      "id": "cp-drawbar-01",
+      "section_id": "9",
+      "order": 12,
+      "title": "Tongue or draw-bar and safety chains",
+      "what_to_check": "Tongue or draw-bar is not bent, cracked, or worn at the eye. Safety chains are attached and not damaged.",
+      "manual_ref": "Sec 11.1.4, p. 11-6",
+      "safety_critical": true,
+      "tags": [
+        "combination"
+      ]
+    },
+    {
+      "id": "rt-lights-01",
+      "section_id": "10",
+      "order": 1,
+      "title": "Tail, brake and turn lights on the truck or tractor",
+      "what_to_check": "Lenses are the correct color (red at rear, amber or red for turn signals), clean, and not broken.",
+      "manual_ref": "Sec 11.1.3, p. 11-6",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "rt-reflectors-01",
+      "section_id": "10",
+      "order": 2,
+      "title": "Rear reflectors on the truck or tractor",
+      "what_to_check": "Reflectors and reflective tape are present, clean, red, and not broken.",
+      "manual_ref": "Sec 11.1.3, p. 11-6",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "rt-splash-01",
+      "section_id": "10",
+      "order": 3,
+      "title": "Splash guards (mud flaps)",
+      "what_to_check": "Flaps are present, not damaged, and securely mounted.",
+      "manual_ref": "Sec 11.1.3, p. 11-6",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "tc-front-01",
+      "section_id": "11",
+      "order": 1,
+      "title": "Trailer front and header board",
+      "what_to_check": "Front of the trailer and the header board are not damaged and are securely fastened.",
+      "manual_ref": "Sec 11.3, p. 11-7",
+      "safety_critical": false,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tc-frame-01",
+      "section_id": "11",
+      "order": 2,
+      "title": "Trailer frame and cross members",
+      "what_to_check": "No cracks, broken welds, holes, or bends.",
+      "manual_ref": "Sec 11.3, p. 11-7",
+      "safety_critical": true,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tc-landing-01",
+      "section_id": "11",
+      "order": 3,
+      "title": "Landing gear",
+      "what_to_check": "Fully raised, with no missing parts, the crank handle secured, and the support frame not damaged. If power-operated, no air or hydraulic leaks.",
+      "manual_ref": "Sec 11.3, p. 11-7; Sec 6.4, p. 6-13",
+      "safety_critical": false,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tc-tandem-01",
+      "section_id": "11",
+      "order": 4,
+      "title": "Tandem release (sliding tandem)",
+      "what_to_check": "Locking pins are fully engaged and the release lever is locked and secured.",
+      "manual_ref": "Sec 11.3, p. 11-7",
+      "safety_critical": true,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tc-lights-01",
+      "section_id": "11",
+      "order": 5,
+      "title": "Trailer side marker lights",
+      "what_to_check": "Side and clearance lights work, are the correct color, clean, and not broken.",
+      "manual_ref": "Sec 11.3, p. 11-7",
+      "safety_critical": false,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tc-reflectors-01",
+      "section_id": "11",
+      "order": 6,
+      "title": "Trailer side reflectors and tape",
+      "what_to_check": "Reflectors and reflective tape are present, clean, and not broken.",
+      "manual_ref": "Sec 11.3, p. 11-7",
+      "safety_critical": false,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tx-springs-01",
+      "section_id": "12",
+      "order": 1,
+      "title": "Leaf springs or air bags",
+      "what_to_check": "No missing, shifted, cracked, or broken leaves. Air bags (if equipped) are not leaking or damaged.",
+      "manual_ref": "Sec 11.1.3, p. 11-4",
+      "safety_critical": true,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tx-mounts-01",
+      "section_id": "12",
+      "order": 2,
+      "title": "Spring mounts and hangers",
+      "what_to_check": "Mounts and hangers are not cracked or broken, with no missing bolts, and are firmly attached to the frame and axle.",
+      "manual_ref": "Sec 11.1.3, p. 11-4",
+      "safety_critical": true,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tx-shocks-01",
+      "section_id": "12",
+      "order": 3,
+      "title": "Shock absorbers",
+      "what_to_check": "Securely mounted and not leaking.",
+      "manual_ref": "Sec 11.1.3, p. 11-4",
+      "safety_critical": false,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tx-torque-01",
+      "section_id": "12",
+      "order": 4,
+      "title": "Torque arms and U-bolts",
+      "what_to_check": "Torque rods or arms and U-bolts are not cracked or broken, with no missing parts.",
+      "manual_ref": "Sec 11.1.3, p. 11-4",
+      "safety_critical": true,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tx-slack-01",
+      "section_id": "12",
+      "order": 5,
+      "title": "Slack adjusters and pushrods",
+      "what_to_check": "No broken, loose, or missing parts. With the brakes released, a pushrod you pull by hand should not move more than about 1 inch.",
+      "manual_ref": "Sec 11.1.3, p. 11-5; Sec 5.3, p. 5-10",
+      "safety_critical": true,
+      "tags": [
+        "air_brakes",
+        "trailer"
+      ],
+      "verify": true,
+      "verify_note": "The 1-inch hand-pull limit is a general rule of thumb; the allowed travel depends on the brake chamber type and size. Confirm the figure your examiner expects."
+    },
+    {
+      "id": "tx-chambers-01",
+      "section_id": "12",
+      "order": 6,
+      "title": "Brake chambers",
+      "what_to_check": "Chambers are not leaking, cracked, or dented, and are mounted securely.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "air_brakes",
+        "trailer"
+      ]
+    },
+    {
+      "id": "tx-brakehoses-01",
+      "section_id": "12",
+      "order": 7,
+      "title": "Brake hoses and lines",
+      "what_to_check": "Air hoses or hydraulic lines are not cracked, worn, chafed, or leaking, and are secured.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tx-drums-01",
+      "section_id": "12",
+      "order": 8,
+      "title": "Brake drums and linings",
+      "what_to_check": "Drums have no cracks longer than half the width of the friction area. Linings are not dangerously thin, loose, or soaked with oil or grease.",
+      "manual_ref": "Sec 11.1.3, p. 11-5; Sec 2.1, p. 2-7",
+      "safety_critical": true,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tx-tread-01",
+      "section_id": "12",
+      "order": 9,
+      "title": "Tire tread depth",
+      "what_to_check": "Tires on this axle need at least 2/32 inch of tread in every major groove.",
+      "manual_ref": "Sec 2.1, p. 2-7; Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tx-tirecond-01",
+      "section_id": "12",
+      "order": 10,
+      "title": "Tire sidewalls and condition",
+      "what_to_check": "No cuts, bulges, or tread separation; no cords showing. Tires on the same axle match in size and type.",
+      "manual_ref": "Sec 2.1, p. 2-7; Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tx-inflation-01",
+      "section_id": "12",
+      "order": 11,
+      "title": "Tire inflation",
+      "what_to_check": "Pressure checked with a gauge and matches the required pressure. Kicking or thumping a tire is not a valid check.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tx-valve-01",
+      "section_id": "12",
+      "order": 12,
+      "title": "Valve stems and caps",
+      "what_to_check": "Valve stems are not cut, cracked, or bent, and caps are in place.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": false,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tx-rims-01",
+      "section_id": "12",
+      "order": 13,
+      "title": "Rims and wheels",
+      "what_to_check": "Rims are not cracked, bent, or damaged, and show no welding repairs. No rust trails that suggest a loose rim.",
+      "manual_ref": "Sec 11.1.3, p. 11-5; Sec 2.1, p. 2-7",
+      "safety_critical": true,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tx-lugs-01",
+      "section_id": "12",
+      "order": 14,
+      "title": "Lug nuts",
+      "what_to_check": "All lug nuts are present and tight. Rust trails or shiny threads around a nut are signs it is loose.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": true,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tx-hub-01",
+      "section_id": "12",
+      "order": 15,
+      "title": "Hub oil seal and axle seal",
+      "what_to_check": "No leaks from the hub or axle seal. If there is a sight glass, the oil is at the proper level.",
+      "manual_ref": "Sec 11.1.3, p. 11-5",
+      "safety_critical": false,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "tx-duals-01",
+      "section_id": "12",
+      "order": 16,
+      "title": "Dual tire spacing",
+      "what_to_check": "Dual tires are evenly spaced, not touching each other, with nothing stuck between them.",
+      "manual_ref": "Sec 2.1, p. 2-7",
+      "safety_critical": false,
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "rr-lights-01",
+      "section_id": "13",
+      "order": 1,
+      "title": "Rear tail, brake, turn and clearance lights",
+      "what_to_check": "Rear lights are red (turn signals red or amber), clean, not broken, and securely mounted. They are tested with power on before departure.",
+      "manual_ref": "Sec 11.1.3, p. 11-6; Sec 11.3, p. 11-7",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "rr-reflectors-01",
+      "section_id": "13",
+      "order": 2,
+      "title": "Rear reflectors and conspicuity tape",
+      "what_to_check": "Reflectors and tape are present, clean, and not broken.",
+      "manual_ref": "Sec 11.1.3, p. 11-6",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "rr-plate-01",
+      "section_id": "13",
+      "order": 3,
+      "title": "License plate and plate light",
+      "what_to_check": "Plate is present, clean, and secure; plate light works.",
+      "manual_ref": "Sec 11.1.3, p. 11-6",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "rr-guard-01",
+      "section_id": "13",
+      "order": 4,
+      "title": "Rear impact guard",
+      "what_to_check": "Underride guard is securely mounted and not bent or broken.",
+      "manual_ref": "Sec 11.3, p. 11-7",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "rr-doors-01",
+      "section_id": "13",
+      "order": 5,
+      "title": "Rear doors, hinges and latches",
+      "what_to_check": "Doors close and latch securely; hinges and seals are not damaged. Ties and straps on an open load are secure.",
+      "manual_ref": "Sec 11.1.3, p. 11-6; Sec 3.1, p. 3-2",
+      "safety_critical": false,
+      "tags": [
+        "cargo"
+      ]
+    },
+    {
+      "id": "sd-body-01",
+      "section_id": "14",
+      "order": 1,
+      "title": "Side body panels and doors",
+      "what_to_check": "Panels are not damaged or loose. Side doors close and latch.",
+      "manual_ref": "Sec 2.1, p. 2-7",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "sd-tape-01",
+      "section_id": "14",
+      "order": 2,
+      "title": "Side reflectors and reflective tape",
+      "what_to_check": "Reflectors and tape along both sides are present, clean, and not broken.",
+      "manual_ref": "Sec 11.1.3, p. 11-6",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "sd-cargo-01",
+      "section_id": "14",
+      "order": 3,
+      "title": "Cargo blocked and braced",
+      "what_to_check": "Cargo is blocked, braced, or otherwise held so it cannot shift, slide, or fall.",
+      "manual_ref": "Sec 3.1, p. 3-2",
+      "safety_critical": true,
+      "tags": [
+        "cargo"
+      ]
+    },
+    {
+      "id": "sd-tiedowns-01",
+      "section_id": "14",
+      "order": 4,
+      "title": "Tie-downs",
+      "what_to_check": "Enough tie-downs for the load; straps, chains, and binders are in good condition and tight.",
+      "manual_ref": "Sec 3.1, p. 3-2",
+      "safety_critical": true,
+      "tags": [
+        "cargo"
+      ]
+    },
+    {
+      "id": "sd-cover-01",
+      "section_id": "14",
+      "order": 5,
+      "title": "Tarps and cargo covers",
+      "what_to_check": "Tarps and covers are tied down so they will not flap, tear, or block your mirrors.",
+      "manual_ref": "Sec 3.1, p. 3-3",
+      "safety_critical": false,
+      "tags": [
+        "cargo"
+      ]
+    },
+    {
+      "id": "sd-bodymount-01",
+      "section_id": "14",
+      "order": 6,
+      "title": "Cargo body mounting (straight truck)",
+      "what_to_check": "Box or body is fastened to the frame with no missing, loose, or broken bolts, U-bolts, or brackets.",
+      "manual_ref": "Sec 11.1.3, p. 11-6",
+      "safety_critical": true,
+      "tags": [
+        "straight_truck"
+      ]
+    },
+    {
+      "id": "sd-busdoor-01",
+      "section_id": "14",
+      "order": 7,
+      "title": "Passenger entry door (bus)",
+      "what_to_check": "If this is a bus: entry door opens and closes fully, glass is intact, and entry steps and handrails are secure and clear.",
+      "manual_ref": "Sec 11.4, p. 11-8",
+      "safety_critical": false,
+      "tags": [
+        "straight_truck"
+      ]
+    },
+    {
+      "id": "sd-busexits-01",
+      "section_id": "14",
+      "order": 8,
+      "title": "Emergency exits (bus)",
+      "what_to_check": "If this is a bus: emergency doors and windows are not blocked, open as designed, and the exit buzzer or alarm works.",
+      "manual_ref": "Sec 11.4, p. 11-8",
+      "safety_critical": true,
+      "tags": [
+        "straight_truck"
+      ]
+    },
+    {
+      "id": "sd-weight-01",
+      "section_id": "14",
+      "order": 9,
+      "title": "Load weight and balance",
+      "what_to_check": "Load is within legal limits and spread so no axle is overloaded and the center of gravity is not too high.",
+      "manual_ref": "Sec 3.1, p. 3-1",
+      "safety_critical": false,
+      "tags": [
+        "cargo"
+      ]
+    },
+    {
+      "id": "bd-signals-01",
+      "section_id": "15",
+      "order": 1,
+      "title": "Turn signals and four-way flashers (all corners)",
+      "what_to_check": "With signals on, walk around and confirm every front, side, and rear signal and the flashers blink.",
+      "manual_ref": "Sec 2.1, p. 2-8",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "bd-brakelights-01",
+      "section_id": "15",
+      "order": 2,
+      "title": "Brake lights",
+      "what_to_check": "Brake lights come on when the service brake is applied.",
+      "manual_ref": "Sec 2.1, p. 2-8",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "bd-mirrors-01",
+      "section_id": "15",
+      "order": 3,
+      "title": "Mirrors",
+      "what_to_check": "Mirrors are clean, not cracked, and adjusted so you can see along both sides and to the rear.",
+      "manual_ref": "Sec 11.1.2, p. 11-3; Sec 2.1, p. 2-8",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "bd-horn-01",
+      "section_id": "15",
+      "order": 4,
+      "title": "Horn",
+      "what_to_check": "Horn works (both air and electric horns if equipped).",
+      "manual_ref": "Sec 11.1.2, p. 11-4",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "bd-heater-01",
+      "section_id": "15",
+      "order": 5,
+      "title": "Heater and defroster",
+      "what_to_check": "Heater and defroster blow air and the defroster clears the windshield.",
+      "manual_ref": "Sec 11.1.2, p. 11-4",
+      "safety_critical": false,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "bk-hyd-01",
+      "section_id": "16",
+      "order": 1,
+      "title": "Hydraulic brake pedal hold",
+      "what_to_check": "Pump the brake pedal three times, then press firmly and hold for five seconds. The pedal should not sink.",
+      "manual_ref": "Sec 11.1.2, p. 11-4",
+      "safety_critical": true,
+      "tags": [
+        "hydraulic_brakes"
+      ]
+    },
+    {
+      "id": "bk-air-buildup-01",
+      "section_id": "16",
+      "order": 2,
+      "title": "Air pressure build-up rate",
+      "what_to_check": "With the engine at operating speed, pressure should build from about 85 to 100 psi within about 45 seconds on a dual air system.",
+      "manual_ref": "Sec 5.3, p. 5-10",
+      "safety_critical": false,
+      "tags": [
+        "air_brakes"
+      ],
+      "verify": true,
+      "verify_note": "Build-up rate depends on the vehicle; the manual also says some vehicles have different specifications. Not one of the figures you supplied, so confirm it in your edition."
+    },
+    {
+      "id": "bk-air-governor-01",
+      "section_id": "16",
+      "order": 3,
+      "title": "Air compressor governor cut-out and cut-in",
+      "what_to_check": "Compressor should stop pumping (cut out) at about 125 psi, and start again (cut in) at about 100 psi as you fan the brakes down.",
+      "manual_ref": "Sec 5.3, p. 5-10; Sec 11.1.2, p. 11-4",
+      "safety_critical": true,
+      "tags": [
+        "air_brakes"
+      ]
+    },
+    {
+      "id": "bk-air-full-01",
+      "section_id": "16",
+      "order": 4,
+      "title": "Both air systems at 100 psi or more",
+      "what_to_check": "Do not drive until both the primary and secondary air systems read at least 100 psi.",
+      "manual_ref": "Sec 5.3, p. 5-11",
+      "safety_critical": true,
+      "tags": [
+        "air_brakes"
+      ]
+    },
+    {
+      "id": "bk-air-leak-static-01",
+      "section_id": "16",
+      "order": 5,
+      "title": "Air leakage, parking brakes released",
+      "what_to_check": "With a fully charged system, engine off, and parking brakes released, time the pressure drop for one minute after the initial drop. It must be under 2 psi per minute for a single vehicle and under 3 psi per minute for a combination.",
+      "manual_ref": "Sec 5.3, p. 5-10; Sec 11.1.2, p. 11-4",
+      "safety_critical": true,
+      "tags": [
+        "air_brakes"
+      ],
+      "verify": true,
+      "verify_note": "Leakage limits are central to the pass or fail decision and are easy to misremember. Verify against the official test standard."
+    },
+    {
+      "id": "bk-air-leak-applied-01",
+      "section_id": "16",
+      "order": 6,
+      "title": "Air leakage, foot brake held",
+      "what_to_check": "Press and hold the foot brake firmly (about 90 psi application). After the initial drop, a loss of more than 3 psi per minute for a single vehicle, or more than 4 psi per minute for a combination, fails.",
+      "manual_ref": "Sec 5.3, p. 5-10; Sec 11.1.2, p. 11-4",
+      "safety_critical": true,
+      "tags": [
+        "air_brakes"
+      ],
+      "verify": true,
+      "verify_note": "Leakage limits are central to the pass or fail decision and are easy to misremember. Verify against the official test standard."
+    },
+    {
+      "id": "bk-air-lowwarn-01",
+      "section_id": "16",
+      "order": 7,
+      "title": "Low air pressure warning",
+      "what_to_check": "Fan the brakes to lower pressure. The low-air warning light and buzzer must come on before pressure drops below 55 psi.",
+      "manual_ref": "Sec 11.1.2, p. 11-4; Sec 5.3, p. 5-10",
+      "safety_critical": true,
+      "tags": [
+        "air_brakes"
+      ],
+      "verify": true,
+      "verify_note": "The pre-trip test section uses 55 psi, but the air brakes section of the same manual has used 60 psi for this check. Confirm which figure your examiner expects."
+    },
+    {
+      "id": "bk-air-spring-01",
+      "section_id": "16",
+      "order": 8,
+      "title": "Spring brakes come on automatically",
+      "what_to_check": "Keep fanning the brakes. Between about 20 and 45 psi the parking (spring) brakes should apply on their own. On a combination, the tractor protection valve closes in this range too.",
+      "manual_ref": "Sec 5.3, p. 5-10; Sec 11.1.2, p. 11-4",
+      "safety_critical": true,
+      "tags": [
+        "air_brakes"
+      ]
+    },
+    {
+      "id": "bk-park-01",
+      "section_id": "16",
+      "order": 9,
+      "title": "Parking brake test",
+      "what_to_check": "With the parking brake set (on a combination, test the tractor and trailer parking brakes in turn), gently try to pull forward in a low gear. The vehicle should not move.",
+      "manual_ref": "Sec 11.1.2, p. 11-4; Sec 5.3, p. 5-11",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "bk-service-01",
+      "section_id": "16",
+      "order": 10,
+      "title": "Service brake test at about 5 mph",
+      "what_to_check": "Release the parking brake, move forward at about 5 mph, and apply the service brake firmly. The vehicle should stop without pulling to one side and without unusual pedal feel or delay.",
+      "manual_ref": "Sec 11.1.2, p. 11-4; Sec 5.3, p. 5-11",
+      "safety_critical": true,
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "id": "bk-trailer-01",
+      "section_id": "16",
+      "order": 11,
+      "title": "Trailer service brakes",
+      "what_to_check": "At low speed, apply the trailer brakes with the hand valve. You should feel the trailer brakes take hold.",
+      "manual_ref": "Sec 6.4, p. 6-14",
+      "safety_critical": true,
+      "tags": [
+        "combination",
+        "air_brakes"
+      ]
+    }
+  ]
+}
