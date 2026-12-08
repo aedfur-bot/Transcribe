@@ -5,7 +5,8 @@ export type Route =
   | { name: 'new' }
   | { name: 'edit'; id: string }
   | { name: 'checklist'; id: string; focus?: string }
-  | { name: 'summary'; id: string };
+  | { name: 'summary'; id: string }
+  | { name: 'diagram'; id: string };
 
 /** Parse a hash like "#/inspection/abc/summary". Hash routing keeps the app working offline from any path. */
 export function parseHash(hash: string): Route {
@@ -17,6 +18,7 @@ export function parseHash(hash: string): Route {
     const id = decodeURIComponent(parts[1]);
     if (parts[2] === 'summary') return { name: 'summary', id };
     if (parts[2] === 'edit') return { name: 'edit', id };
+    if (parts[2] === 'diagram') return { name: 'diagram', id };
     return { name: 'checklist', id, focus: params.get('item') ?? undefined };
   }
   return { name: 'home' };
@@ -32,6 +34,8 @@ export function href(r: Route): string {
       return `#/inspection/${encodeURIComponent(r.id)}/edit`;
     case 'summary':
       return `#/inspection/${encodeURIComponent(r.id)}/summary`;
+    case 'diagram':
+      return `#/inspection/${encodeURIComponent(r.id)}/diagram`;
     case 'checklist':
       return `#/inspection/${encodeURIComponent(r.id)}${r.focus ? `?item=${encodeURIComponent(r.focus)}` : ''}`;
   }

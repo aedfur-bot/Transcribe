@@ -6,6 +6,7 @@ import { ItemCard } from '../components/ItemCard';
 import { filterChecklist, VEHICLE_LABELS, BRAKE_LABELS } from '../logic/checklist';
 import { sectionProgress, summarize } from '../logic/summary';
 import { href } from '../router';
+import { viewsFor } from '../anatomy/data';
 
 export default function ChecklistScreen({ id, focus }: { id: string; focus?: string }) {
   const inspection = useLiveQuery(() => db.inspections.get(id), [id], null);
@@ -66,6 +67,11 @@ export default function ChecklistScreen({ id, focus }: { id: string; focus?: str
             </div>
           )}
           <p className="muted small saved-note">Changes save automatically on this device.</p>
+          {viewsFor(inspection.vehicleType).length > 0 && (
+            <a className="btn btn-secondary btn-block" href={href({ name: 'diagram', id })}>
+              Find items on the vehicle diagram
+            </a>
+          )}
         </div>
 
         {groups.map(({ section, items }) => {

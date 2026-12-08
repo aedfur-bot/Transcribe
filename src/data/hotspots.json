@@ -1,0 +1,387 @@
+{
+  "version": 1,
+  "note": "Shape coordinates are in each view's SVG viewBox units. Every checklist item must appear in at least one hotspot or in unmapped.",
+  "hotspots": [
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-steer-susp",
+      "shape": {
+        "type": "rect",
+        "x": 50,
+        "y": 180,
+        "width": 60,
+        "height": 48
+      },
+      "item_ids": [
+        "sa-linkage-01",
+        "sa-springs-01",
+        "sa-mounts-01",
+        "sa-shocks-01",
+        "sa-slack-01",
+        "sa-chambers-01",
+        "sa-brakehoses-01",
+        "sa-drums-01"
+      ],
+      "section_id": "5",
+      "label": "Steering axle: linkage, suspension and brakes"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-steer-wheel",
+      "shape": {
+        "type": "circle",
+        "cx": 80,
+        "cy": 266,
+        "r": 36
+      },
+      "item_ids": [
+        "sa-tread-01",
+        "sa-tirecond-01",
+        "sa-inflation-01",
+        "sa-valve-01",
+        "sa-rims-01",
+        "sa-lugs-01",
+        "sa-hub-01"
+      ],
+      "section_id": "5",
+      "label": "Steering axle tire and wheel"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-mirror",
+      "shape": {
+        "type": "rect",
+        "x": 90,
+        "y": 64,
+        "width": 48,
+        "height": 56
+      },
+      "item_ids": [
+        "dd-mirror-01"
+      ],
+      "section_id": "6",
+      "label": "Mirror and bracket"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-door",
+      "shape": {
+        "type": "rect",
+        "x": 140,
+        "y": 64,
+        "width": 84,
+        "height": 120
+      },
+      "item_ids": [
+        "dd-door-01"
+      ],
+      "section_id": "6",
+      "label": "Driver door, steps and grab handle"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-frame",
+      "shape": {
+        "type": "rect",
+        "x": 140,
+        "y": 188,
+        "width": 90,
+        "height": 48
+      },
+      "item_ids": [
+        "uv-frame-01",
+        "uv-driveshaft-01",
+        "uv-lines-01"
+      ],
+      "section_id": "7",
+      "label": "Frame, drive shaft, lines and wiring (underneath)"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-fuel",
+      "shape": {
+        "type": "rect",
+        "x": 140,
+        "y": 238,
+        "width": 90,
+        "height": 50
+      },
+      "item_ids": [
+        "dd-fuel-01"
+      ],
+      "section_id": "6",
+      "label": "Fuel tank and cap"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-battery",
+      "shape": {
+        "type": "rect",
+        "x": 234,
+        "y": 238,
+        "width": 48,
+        "height": 48
+      },
+      "item_ids": [
+        "dd-battery-01"
+      ],
+      "section_id": "6",
+      "label": "Battery box"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-exhaust",
+      "shape": {
+        "type": "rect",
+        "x": 232,
+        "y": 40,
+        "width": 48,
+        "height": 140
+      },
+      "item_ids": [
+        "uv-exhaust-01"
+      ],
+      "section_id": "7",
+      "label": "Exhaust stack and piping"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-drive-susp",
+      "shape": {
+        "type": "rect",
+        "x": 284,
+        "y": 180,
+        "width": 142,
+        "height": 48
+      },
+      "item_ids": [
+        "dx-torque-01",
+        "dx-springs-01",
+        "dx-mounts-01",
+        "dx-shocks-01",
+        "dx-slack-01",
+        "dx-chambers-01",
+        "dx-brakehoses-01",
+        "dx-drums-01"
+      ],
+      "section_id": "8",
+      "label": "Drive axles: suspension and brakes"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-drive-tires",
+      "shape": {
+        "type": "rect",
+        "x": 284,
+        "y": 230,
+        "width": 142,
+        "height": 72
+      },
+      "item_ids": [
+        "dx-tread-01",
+        "dx-tirecond-01",
+        "dx-inflation-01",
+        "dx-valve-01",
+        "dx-rims-01",
+        "dx-lugs-01",
+        "dx-hub-01",
+        "dx-duals-01"
+      ],
+      "section_id": "8",
+      "label": "Drive axle tires and wheels"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-trailer-front",
+      "shape": {
+        "type": "rect",
+        "x": 300,
+        "y": 40,
+        "width": 52,
+        "height": 70
+      },
+      "item_ids": [
+        "tc-front-01"
+      ],
+      "section_id": "11",
+      "label": "Trailer front and header board"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-trailer-body",
+      "shape": {
+        "type": "rect",
+        "x": 360,
+        "y": 44,
+        "width": 190,
+        "height": 108
+      },
+      "item_ids": [
+        "sd-body-01"
+      ],
+      "section_id": "14",
+      "label": "Trailer side panels"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-trailer-markers",
+      "shape": {
+        "type": "rect",
+        "x": 600,
+        "y": 36,
+        "width": 80,
+        "height": 56
+      },
+      "item_ids": [
+        "tc-lights-01"
+      ],
+      "section_id": "11",
+      "label": "Trailer side marker lights"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-trailer-tape",
+      "shape": {
+        "type": "rect",
+        "x": 500,
+        "y": 156,
+        "width": 326,
+        "height": 48
+      },
+      "item_ids": [
+        "tc-reflectors-01",
+        "sd-tape-01"
+      ],
+      "section_id": "11",
+      "label": "Side reflectors and reflective tape"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-landing",
+      "shape": {
+        "type": "rect",
+        "x": 440,
+        "y": 212,
+        "width": 56,
+        "height": 84
+      },
+      "item_ids": [
+        "tc-landing-01"
+      ],
+      "section_id": "11",
+      "label": "Landing gear"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-trailer-frame",
+      "shape": {
+        "type": "rect",
+        "x": 500,
+        "y": 210,
+        "width": 286,
+        "height": 48
+      },
+      "item_ids": [
+        "tc-frame-01"
+      ],
+      "section_id": "11",
+      "label": "Trailer frame and cross members"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-tandem",
+      "shape": {
+        "type": "rect",
+        "x": 790,
+        "y": 210,
+        "width": 50,
+        "height": 56
+      },
+      "item_ids": [
+        "tc-tandem-01"
+      ],
+      "section_id": "11",
+      "label": "Tandem release (sliding tandem)"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-trailer-susp",
+      "shape": {
+        "type": "rect",
+        "x": 844,
+        "y": 180,
+        "width": 142,
+        "height": 48
+      },
+      "item_ids": [
+        "tx-torque-01",
+        "tx-springs-01",
+        "tx-mounts-01",
+        "tx-shocks-01",
+        "tx-slack-01",
+        "tx-chambers-01",
+        "tx-brakehoses-01",
+        "tx-drums-01"
+      ],
+      "section_id": "12",
+      "label": "Trailer axles: suspension and brakes"
+    },
+    {
+      "view_id": "combo-driver-side",
+      "hotspot_id": "ds-trailer-tires",
+      "shape": {
+        "type": "rect",
+        "x": 844,
+        "y": 230,
+        "width": 142,
+        "height": 72
+      },
+      "item_ids": [
+        "tx-tread-01",
+        "tx-tirecond-01",
+        "tx-inflation-01",
+        "tx-valve-01",
+        "tx-rims-01",
+        "tx-lugs-01",
+        "tx-hub-01",
+        "tx-duals-01"
+      ],
+      "section_id": "12",
+      "label": "Trailer tires and wheels"
+    }
+  ],
+  "unmapped": [
+    {
+      "item_id": "ap-park-01",
+      "reason": "No physical location on the vehicle: done before or while approaching it."
+    },
+    {
+      "item_id": "ap-chock-01",
+      "reason": "No physical location on the vehicle: done before or while approaching it."
+    },
+    {
+      "item_id": "ap-keys-01",
+      "reason": "No physical location on the vehicle: done before or while approaching it."
+    },
+    {
+      "item_id": "ov-general-01",
+      "reason": "No physical location on the vehicle: done before or while approaching it."
+    },
+    {
+      "item_id": "ov-leaks-01",
+      "reason": "No physical location on the vehicle: done before or while approaching it."
+    },
+    {
+      "item_id": "ov-area-01",
+      "reason": "No physical location on the vehicle: done before or while approaching it."
+    },
+    {
+      "item_id": "ov-dvir-01",
+      "reason": "No physical location on the vehicle: done before or while approaching it."
+    },
+    {
+      "item_id": "ov-papers-01",
+      "reason": "No physical location on the vehicle: done before or while approaching it."
+    }
+  ]
+}
